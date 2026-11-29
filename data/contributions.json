@@ -1,42 +1,7 @@
 {
   "username": "ritesh469",
-  "generated_at": "2026-11-28T15:32:23.832348Z",
+  "generated_at": "2026-11-29T15:34:39.028170Z",
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1856,6 +1821,11 @@
       "date": "2026-11-28",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
@@ -1863,7 +1833,7 @@
     "current_streak": 0,
     "longest_streak": 0,
     "best_day": {
-      "date": "2025-11-23",
+      "date": "2025-11-30",
       "count": 0,
       "level": 0
     },
